@@ -1,12 +1,41 @@
-# Hi, I'm Jonas 👋
+# Jonas Ezequiel Morais
 
-Full stack developer from Brazil, building ERP software, integrations and automations.
+Full stack developer from Joinville, Brazil.
 
-- 💼 Software Developer at Dalmark Systems: React, Node.js, Oracle, Docker on AWS
-- 🏠 Side project: a rental management system where ~80% of WhatsApp inquiries are handled automatically with n8n + AI
-- 🧾 Background in billing, logistics and tax operations, so I know the business side of ERPs
-- 🔒 Most of my professional work lives in private company repositories, so the contribution graph reflects activity but not the code
+## About me
 
-**Stack:** React · Node.js · PostgreSQL · Oracle · SQL Server · MySQL · MongoDB · AWS · Docker · Linux · n8n
+I've been into technology since I was a kid. What I like most is automating things and building tools that make life easier, both for clients at work and for my own small businesses. My rental units, for example, run on a system I wrote myself, and most of the WhatsApp messages from people interested in renting are answered automatically.
 
-📫 [LinkedIn](https://www.linkedin.com/in/jonasmorais-dev/)
+## Stack
+
+- Frontend: React
+- Backend: Node.js, PHP
+- Databases: Oracle, PostgreSQL, SQL Server, MySQL, MongoDB
+- Cloud and infrastructure: AWS, Docker, Linux
+- Automation: n8n, WhatsApp integrations, AI
+
+## Experience
+
+### Dalmark Systems (2022 - present)
+
+Software Developer. I work on ERP software for our clients, mostly React on the front end and Node.js on the back end, including the authentication service. I also take care of the production environment on AWS with Docker and the Oracle test databases the team uses to reproduce client issues.
+
+### Rental management system (personal project)
+
+A system to manage my rental units: units, tenants, contracts and occupancy. I connected it to WhatsApp using n8n, and today about 80% of the conversations with people interested in renting are handled automatically. When a question doesn't fit the usual flow, an AI assistant answers it using real data from the system.
+
+### Rohden Vidros (2015 - 2022)
+
+I started in billing and logistics and later moved to ERP support. That's where I wrote my first real system, a PHP and MySQL portal that helped the billing team with tax rules, customer-specific rules, carrier codes and box labels. As a support analyst, I wrote SQL queries to cover missing ERP features, analyzed electronic invoice errors and helped implement SPED Block K.
+
+## Education
+
+Bachelor's degree in Information Systems, UNIASSELVI (2014 - 2017)
+
+## About my contributions
+
+Most of my work is in private company repositories, so the contribution graph shows activity but not the code.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/jonasmorais-dev/
