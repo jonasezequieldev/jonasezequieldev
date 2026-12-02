@@ -4,7 +4,7 @@ Full stack developer from Joinville, Brazil.
 
 ## About me
 
-I've been into technology since I was a kid. What I like most is automating things and building tools that make life easier, both for clients at work and for my own small businesses. My rental units, for example, run on a system I wrote myself, and most of the WhatsApp messages from people interested in renting are answered automatically.
+I've been into technology since I was a kid. What I like most is automating things and building tools that make life easier, both for clients at work and for our rental holding company. The properties we manage run on a system I wrote myself, from answering WhatsApp inquiries to sending charges to tenants.
 
 ## Stack
 
@@ -20,9 +20,9 @@ I've been into technology since I was a kid. What I like most is automating thin
 
 Software Developer. I work on ERP software for our clients, mostly React on the front end and Node.js on the back end, including the authentication service. I also take care of the production environment on AWS with Docker and the Oracle test databases the team uses to reproduce client issues.
 
-### Rental management system (personal project)
+### Rental management system (our rental holding company)
 
-A system to manage my rental units: units, tenants, contracts and occupancy. I connected it to WhatsApp using n8n, and today about 80% of the conversations with people interested in renting are handled automatically. When a question doesn't fit the usual flow, an AI assistant answers it using real data from the system.
+The system that runs our rental holding company: units, tenants, contracts and occupancy. I connected it to WhatsApp using n8n, and today about 80% of the conversations with people interested in renting are handled automatically. When a question doesn't fit the usual flow, an AI assistant answers it using real data from the system. Charges are generated quickly and sent straight to each tenant's WhatsApp with a ready-to-pay Pix code (Brazil's instant payment system).
 
 ### Rohden Vidros (2015 - 2022)
 
